@@ -16,38 +16,15 @@
   <img alt="YOLO" src="https://img.shields.io/badge/-YOLO-00ffff?style=flat-square&logo=yolo&logoColor=black" />
 </p>
 
-> 🧭 **现在主要在折腾**：[青梧输入法](https://github.com/zizhennini/qingwu-ime)（Linux 桌面输入法） · [NexLink](https://github.com/zizhennini/nexlink)（ESP32-S3 无线调试器） · RK3588 端侧具身智能
+> 🧭 **最近在折腾**：Linux 中文输入法 · ESP32-S3 无线调试器 · RK3588 端侧具身智能 · PCB 图像工具 · DeepSeek Harness 插件
 
 ---
 
-## 🪶 代表作：青梧输入法
-
-<p align="center">
-  <a href="https://github.com/zizhennini/qingwu-ime/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/zizhennini/qingwu-ime?style=flat-square&label=release&color=2dd4ee" /></a>
-  <img alt="platform" src="https://img.shields.io/badge/Linux-Fcitx%204%20%2F%205-2d6a4f?style=flat-square&logo=linux&logoColor=white" />
-  <a href="https://github.com/zizhennini/qingwu-ime/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/github/license/zizhennini/qingwu-ime?style=flat-square&color=34d399" /></a>
-  <a href="https://zizhennini.github.io/qingwu-ime/"><img alt="demo" src="https://img.shields.io/badge/demo-GitHub%20Pages-1677ff?style=flat-square&logo=githubpages&logoColor=white" /></a>
-  <a href="https://github.com/zizhennini/qingwu-ime/stargazers"><img alt="stars" src="https://img.shields.io/github/stars/zizhennini/qingwu-ime?style=flat-square&color=fbbf24" /></a>
-</p>
-
-面向 Linux 桌面的中文拼音输入法：同一套 C++ 引擎，同时提供 **Fcitx 4** 与 **Fcitx 5** 原生插件，按键流、候选、配置与用户词库完全一致。
-
-| 能力 | 说明 |
-| --- | --- |
-| ⌨️ 大词库 | 146 万条拼音词条 · 全拼 / 简拼 / 7 组模糊音 / 5 种双拼 |
-| 🧠 真组句 | 逐音节整句候选、部分选择、用户词频自学习 |
-| 🎨 8 套主题 | 横排 / 竖排、每页 1–10 个候选，3 套青梧专属渐变主题 |
-| ⚡ 热加载 | `qingwu-config` 命令行与 `qingwu-tray` 托盘，改完即时生效 |
-| 📦 开箱即用 | Ubuntu 20.04 / 22.04 / 24.04 / 26.04 安装包，CI 自动构建 |
-
-[仓库](https://github.com/zizhennini/qingwu-ime) · [Releases](https://github.com/zizhennini/qingwu-ime/releases) · [在线演示](https://zizhennini.github.io/qingwu-ime/)
-
----
-
-## 🛠️ 其它在做的项目
+## 🚀 项目
 
 | 项目 | 说明 |
 | --- | --- |
+| 🪶 [**青梧输入法**](https://github.com/zizhennini/qingwu-ime) | Linux 中文拼音输入法：同一套 C++ 引擎提供 **Fcitx 4** 与 **Fcitx 5** 原生插件，191 万词条 · 12 套主题 · 全拼 / 简拼 / 5 种双拼 / 7 组模糊音 · 托盘与命令行热加载 · Ubuntu 全系 .deb。[Releases](https://github.com/zizhennini/qingwu-ime/releases) · [在线演示](https://zizhennini.github.io/qingwu-ime/) |
 | 🔧 [**NexLink**](https://github.com/zizhennini/nexlink) | ESP32-S3 无线硬件调试器：USB **CMSIS-DAP** 探针 · 无线串口桥 · SPI/I2C/PWM 协议分析 · **MCP** 让 AI 直接操硬件；OLED 6 屏 UI + Web 控制台 + OTA |
 | 🦾 [**RK3588 端侧具身智能**](https://github.com/zizhennini/RK3588-Based-Edge-Side-Embodied-Intelligent-Actuator) | RK3588 + SO-ARM101 机械臂 + 多模态：RKNN · PyTorch · 目标检测 / 抓取规划 · LeRobot |
 | 🖼️ [**pcb-vis**](https://github.com/zizhennini/pcb-vis) | PCB 图像处理工具：预处理 · 颜色替换 · 智能简化 · 遮罩生成 · 批量导出 |
